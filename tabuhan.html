@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="article.css">
+    <title>Tabuhan Island</title>
+</head>
+<body>
+    <section id="header" class="tabuhan">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.php" class="logo-link"><h1>BANYUWANGI</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinasi.html">Destinations</a></li>
+                </ul>
+            </nav>
+            <div class="header-content">
+                <h1>Tabuhan Island</h1>
+            </div>
+        </div>
+    </section>
+
+    <section id="overall">
+        <div class="overall">
+            <div class="description">
+                <h2>Tabuhan Island</h2>
+                <p>Located in the Bali Strait, Tabuhan Island is a small, untouched paradise just a short boat ride from the mainland. The island is part of the Wongsorejo sub-district in Banyuwangi and is often praised for its serene atmosphere, making it ideal for those looking to escape the crowds.
+                There are no permanent residents or commercial facilities on the island, which adds to its raw, natural charm. 
+                </p>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31605.02827642726!2d114.44051139456153!3d-8.0371790428155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd13f6c4582f3d1%3A0x5a182cafde666aea!2sPulau%20Tabuhan!5e0!3m2!1sid!2sid!4v1760195928179!5m2!1sid!2sid" width="400" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <h1>Here are several exciting activities you can enjoy at Tabuhan Island</h1>
+        <div class="slider-container">
+            <button class="slider-btn prev">&#10094;</button>
+            <div class="activities-slider">
+            <div class="activity">
+                <img src="properties/snorkeling.jpg" alt="">
+                <h3>Snoerkeling and Diving</h3>
+                <p>Explore vibrant coral reefs and spot tropical fish in crystal-clear waters.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/sunbath.jpg" alt="">
+                <h3>Beach Picnics and Sunbathing</h3>
+                <p>Relax on soft white sand with panoramic views</p>
+            </div>
+            <div class="activity">
+                <img src="properties/boat.jpg" alt="">
+                <h3>Boat Cruising</h3>
+                <p>Enjoy the sea breeze and sceninc views during the boat ride</p>
+            </div>
+            <div class="activity">
+                <img src="properties/canoeing.jpg" alt="">
+                <h3>Canoeing</h3>
+                <p>The island’s surrounding sea is generally calm, especially in the morning, making it ideal for paddling.</p>
+            </div>
+            </div>
+            <button class="slider-btn next">&#10095;</button>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Aaliyah. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const slider = document.querySelector('.activities-slider');
+        const nextBtn = document.querySelector('.slider-btn.next');
+        const prevBtn = document.querySelector('.slider-btn.prev');
+        const slideWidth = 324; // width card + gap
+
+        nextBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: slideWidth, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: -slideWidth, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>

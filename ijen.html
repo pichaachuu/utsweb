@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="article.css">
+    <title>Ijen Crater</title>
+</head>
+<body>
+    <section id="header" class="ijen">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.php" class="logo-link"><h1>BANYUWANGI</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinasi.html">Destinations</a></li>
+                </ul>
+            </nav>
+            <div class="header-content">
+                <h1>Ijen Crater</h1>
+            </div>
+        </div>
+    </section>
+
+    <section id="overall">
+        <div class="overall">
+            <div class="description">
+                <h2>Ijen Crater</h2>
+                <p>Mount Ijen, located on the eastern tip of Java, is famed for its rare Blue Fire phenomenon — a glowing blue flame found in only a few places on Earth. The trek to its summit reveals starry skies, crisp mountain air, and a turquoise sulfur lake that shimmers at sunrise. Visitors also witness the resilience of local sulfur miners working amidst this natural wonder. More than a destination, Mount Ijen offers a breathtaking and soulful experience that lingers long after the journey ends.</p>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7900.849953934612!2d114.23663243745021!3d-8.05805954492881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd1360879927549%3A0xa9c052cab461fff1!2sKawah%20Ijen!5e0!3m2!1sid!2sid!4v1760168853716!5m2!1sid!2sid" 
+                width="400" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <h1>Here are several exciting activities you can enjoy at Ijen Crater</h1>
+        <div class="slider-container">
+            <button class="slider-btn prev">&#10094;</button>
+            <div class="activities-slider">
+            <div class="activity">
+                <img src="properties/blue-fire.jpg" alt="">
+                <h3>Witness the Blue Fire Phenomenon</h3>
+                <p>Hike at midnight to see the rare electric-blue flames rising from the sulfur vents.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/sunriseijen.jpg" alt="">
+                <h3>Sunrise Trekking to the Crater Rim</h3>
+                <p>Reach the summit before dawn to catch a breathtaking sunrise over the turquoise acidic lake.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/sulfur.jpg" alt="">
+                <h3>Observe Sulfur Miners in Action</h3>
+                <p>Watch local miners extract sulfur manually from the crater floor.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/hutanijen.jpg" alt="">
+                <h3>Exploring the Forest Around Ijen Crater</h3>
+                <p>Walking through lush greenery and breathing in the fresh mountain air offers a refreshing experience.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/ojekijen.jpeg" alt="">
+                <h3>Riding a Trolley Taxi for a Unique Adventure</h3>
+                <p>Try a trolley taxi ride pulled by local porters — a one-of-a-kind experience.</p>
+            </div>
+            </div>
+            <button class="slider-btn next">&#10095;</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Aaliyah. All rights reserved.</p>
+    </footer>
+
+
+    <script>
+        const slider = document.querySelector('.activities-slider');
+        const nextBtn = document.querySelector('.slider-btn.next');
+        const prevBtn = document.querySelector('.slider-btn.prev');
+        const slideWidth = 324;
+
+        nextBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: slideWidth, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: -slideWidth, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>

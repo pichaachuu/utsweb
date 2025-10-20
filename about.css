@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --color-sky: #A5D8FF;
+  --color-blue: #74C0FC;
+  --color-deepblue: #1E81CE;
+  --color-white: #FFFFFF;
+  --color-lightgray: #F4F7FA;
+}
+ 
+* { 
+  margin: 0;
+  padding: 0; 
+  box-sizing: border-box; 
+} 
+
+body { 
+  font-family: 'Poppins', sans-serif; 
+  overflow-x: hidden;
+  background-color: #f9f9f9;
+
+} 
+
+a { 
+  text-decoration: none; 
+  color: inherit; 
+  padding: 32px 0; 
+} 
+
+#header {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-image: url("properties/baluran.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#header .container {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+.container{ 
+  max-width: 1200px; 
+  margin: auto; 
+  padding: 0 8px;
+} 
+
+nav {
+  position: relative; 
+  display: flex; 
+  justify-content: space-between; 
+  padding: 32px 0; 
+} 
+
+nav ul { 
+  display: flex; 
+  list-style: none; 
+  gap: 32px; 
+  font-size: 18px; 
+}
+
+.nav-links li a {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+nav .logo { 
+  font-size: 15px; 
+} 
+
+.header-content { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+  margin-top: 150px; 
+  text-align: center;
+  font-size: 25px;
+}
+
+.about-section {
+  margin-top: 60px;
+  padding: 0 32px;
+}
+
+.about-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.about-wrapper.reverse {
+  flex-direction: row;
+}
+
+.about-wrapper.reverse .about-img {
+  order: -1;
+}
+
+.about-text {
+  max-width: 500px;
+}
+
+.about-text h1 {
+  font-size: 32px;
+  color: var(--primary-dark);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.about-img img {
+  max-width: 450px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  margin-top: 80px;
+  background-color: var(--color-blue);
+  color: #fff;
+  text-align: left;
+  padding: 20px 10px;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+  margin: 0;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="article.css">
+    <title>De Djawatan</title>
+</head>
+<body>
+    <section id="header" class="djawatan">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.php" class="logo-link"><h1>BANYUWANGI</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinasi.html">Destinations</a></li>
+                </ul>
+            </nav>
+            <div class="header-content">
+                <h1>De Djawatan</h1>
+            </div>
+        </div>
+    </section>
+
+    <section id="overall">
+        <div class="overall">
+            <div class="description">
+                <h2>De Djawatan</h2>
+                <p>Located in Benculuk Village, De Djawatan is a protected forest area managed by Perhutani. Its most striking feature is the hundreds of century-old trembesi trees, whose massive branches and hanging vines create a magical, tunnel-like canopy. The forest’s lush greenery and cool air make it a favorite escape for both locals and tourists.
+                </p>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.6972212264245!2d114.22382827404279!3d-8.431365285156556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd3fe62c5593ba5%3A0x15f27e685537adfd!2sDe%20Djawatan%20Forest%20-%20Banyuwangi!5e0!3m2!1sid!2sid!4v1760198556102!5m2!1sid!2sid" 
+                width="400" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <h1>Here are several exciting activities you can enjoy at De Djawatan</h1>
+        <div class="slider-container">
+            <button class="slider-btn prev">&#10094;</button>
+            <div class="activities-slider">
+            <div class="activity">
+                <img src="properties/d1.jpg" alt="">
+                <h3>Nature Walks Under Trembesi Tree</h3>
+                <p>Stroll beneath the towering, moss-covered trembesi trees with their dramatic, twisted branches.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/d2.jpg" alt="">
+                <h3>Picnicking in the Shaded</h3>
+                <p>Enjoy a relaxing picnic with friends or family in designated rest areas..</p>
+            </div>
+            <div class="activity">
+                <img src="properties/d3.jpg" alt="">
+                <h3>Enjoy Delman</h3>
+                <p>The delman takes you through winding paths shaded by massive trembesi trees, offering a peaceful and nostalgic experience</p>
+            </div>
+            <div class="activity">
+                <img src="properties/d4.jpg" alt="">
+                <h3>Slow Photography Walks</h3>
+                <p>Take your time capturing the forest’s textures, light patterns, and whimsical tree shapes.</p>
+            </div>
+            </div>
+            <button class="slider-btn next">&#10095;</button>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Aaliyah. All rights reserved.</p>
+    </footer>
+
+
+    <script>
+        const slider = document.querySelector('.activities-slider');
+        const nextBtn = document.querySelector('.slider-btn.next');
+        const prevBtn = document.querySelector('.slider-btn.prev');
+        const slideWidth = 324; // width card + gap
+
+        nextBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: slideWidth, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: -slideWidth, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>

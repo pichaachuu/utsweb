@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --color-sky: #A5D8FF;
+  --color-blue: #74C0FC;
+  --color-deepblue: #1E81CE;
+  --color-white: #FFFFFF;
+  --color-lightgray: #F4F7FA;
+}
+ 
+* { 
+  margin: 0;
+  padding: 0; 
+  box-sizing: border-box; 
+} 
+
+body { 
+  font-family: 'Poppins', sans-serif; 
+  overflow-x: hidden;
+  background-color: #f9f9f9;
+
+} 
+
+a { 
+  text-decoration: none; 
+  color: inherit; 
+  padding: 32px 0; 
+} 
+
+#header {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-image: url("properties/destination-header.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#header .container {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+.container{ 
+  max-width: 1200px; 
+  margin: auto; 
+  padding: 0 8px;
+} 
+
+nav {
+  position: relative; 
+  display: flex; 
+  justify-content: space-between; 
+  padding: 32px 0; 
+} 
+
+nav ul { 
+  display: flex; 
+  list-style: none; 
+  gap: 32px; 
+  font-size: 18px; 
+}
+
+.nav-links li a {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+nav .logo { 
+  font-size: 15px; 
+} 
+
+.header-content { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+  margin-top: 150px; 
+  text-align: center;
+  font-size: 30px;
+}
+
+#destinations {
+  padding: 64px 32px;
+  text-align: center;
+}
+
+#destinations h1 {
+  font-size: 36px;
+  margin-bottom: 48px;
+  color: #333;
+}
+
+.slider-container {
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.destination-slider {
+  display: flex;
+  gap: 24px;
+  scroll-behavior: smooth;
+  overflow-x: auto;
+  padding-bottom: 16px;
+}
+
+.destination-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.destination {
+  min-width: 300px;
+  flex: 0 0 auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.image-overlay {
+  position: relative;
+  width: 100%;
+}
+
+.image-overlay img {
+  width: 340px;
+  height: 416px;
+  display: block;
+  border-radius: 12px;
+}
+
+.image-overlay a img {
+  transition: transform 0.3s ease;
+}
+
+.image-overlay a:hover img {
+  transform: scale(1.05);
+}
+
+.image-overlay h3 {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  margin: 0;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255,255,255,0.9);
+  border: none;
+  font-size: 24px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  z-index: 2;
+  transition: all 0.3s;
+}
+
+.slider-btn:hover {
+  background-color: var(--color-deepblue);
+  color: white;
+}
+
+.slider-btn.prev {
+  left: 10px;
+}
+
+.slider-btn.next {
+  right: 10px;
+}
+
+footer {
+  margin-top: 80px;
+  background-color: var(--color-blue);
+  color: #fff;
+  text-align: left;
+  padding: 20px 10px;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+}
+
+footer p {
+  margin: 0;
+  letter-spacing: 0.5px;
+}

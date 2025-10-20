@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="article.css">
+    <title>Red Island</title>
+</head>
+<body>
+    <section id="header" class="redisland">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.php" class="logo-link"><h1>BANYUWANGI</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinasi.html">Destinations</a></li>
+                </ul>
+            </nav>
+            <div class="header-content">
+                <h1>Red Island</h1>
+            </div>
+        </div>
+    </section>
+
+    <section id="overall">
+        <div class="overall">
+            <div class="description">
+                <h2>Red Island</h2>
+                <p>Located in southern Banyuwangi, Red Island gets its name from the small reddish hill that rises just offshore, especially vibrant during sunset. The beach stretches wide with soft white sand, calm waters, and a relaxed vibe that makes it ideal for both adventure and leisure.
+                Unlike the rugged coral beaches of nearby G-Land, Red Island’s sandy seabed makes it safe and beginner-friendly for surfing. It’s a favorite among local and international surfers looking for consistent waves without the crowds.
+                </p>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31559.779728643774!2d113.99304699520444!3d-8.598641718886826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd40f3ce1bc2ce3%3A0xda32d7864c0d0c2c!2sPulau%20Merah!5e0!3m2!1sid!2sid!4v1760196901741!5m2!1sid!2sid" width="400" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <h1>Here are several exciting activities you can enjoy at Red Island</h1>
+        <div class="slider-container">
+            <button class="slider-btn prev">&#10094;</button>
+            <div class="activities-slider">
+            <div class="activity">
+                <img src="properties/surf.jpg" alt="">
+                <h3>Surfing</h3>
+                <p>Red Island is famous for its gentle, consistent waves — ideal for beginners and intermediate surfers.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/ri2.jpg" alt="">
+                <h3>Sunset Watching</h3>
+                <p>The offshore red-hued hill glows beautifully during sunset, creating a dramatic and photogenic scene.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/walking.jpg" alt="">
+                <h3>Beach Walks and Relaxation</h3>
+                <p>Stroll along the wide sandy shore or simply relax under a beach umbrella.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/seafood.jpg" alt="">
+                <h3>Try Local Seafood</h3>
+                <p>Enjoy grilled fish, shrimp, and other fresh catches at nearby warungs (local eateries).</p>
+            </div>
+            </div>
+            <button class="slider-btn next">&#10095;</button>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Aaliyah. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const slider = document.querySelector('.activities-slider');
+        const nextBtn = document.querySelector('.slider-btn.next');
+        const prevBtn = document.querySelector('.slider-btn.prev');
+        const slideWidth = 324; // width card + gap
+
+        nextBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: slideWidth, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: -slideWidth, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>

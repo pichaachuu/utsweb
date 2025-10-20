@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="article.css">
+    <title>Baluran National Park</title>
+</head>
+<body>
+    <section id="header" class="baluran">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.php" class="logo-link"><h1>BANYUWANGI</h1></a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinasi.html">Destinations</a></li>
+                </ul>
+            </nav>
+            <div class="header-content">
+                <h1>Baluran National Park</h1>
+            </div>
+        </div>
+    </section>
+
+    <section id="overall">
+        <div class="overall">
+            <div class="description">
+                <h2>Baluran National Park</h2>
+                <p>Baluran National Park, often called the “Little Africa of Java,” offers a striking blend of savanna landscapes, dense forests, and coastal beauty. Located in East Java, this park is home to diverse wildlife such as deer, buffalo, monkeys, and exotic birds — all roaming freely across vast open plains. Visitors can explore the iconic Bekol savanna, where golden grass stretches beneath a backdrop of Mount Baluran, creating a dramatic and photogenic scene.</p>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.6086000024084!2d114.3849755740324!3d-7.831183077790325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd1249454d7c085%3A0x67067c7ed3eced4b!2sTaman%20Nasional%20Baluran!5e0!3m2!1sid!2sid!4v1760174100454!5m2!1sid!2sid" 
+                width="400" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities">
+        <h1>Here are several exciting activities you can enjoy at Baluran National Park</h1>
+        <div class="slider-container">
+            <button class="slider-btn prev">&#10094;</button>
+            <div class="activities-slider">
+            <div class="activity">
+                <img src="properties/pt1.jpg" alt="">
+                <h3>Wildlife Safari</h3>
+                <p>Explore the open savanna and observe wild animals like deer, bull, monkeys, and exotic birds roaming freely in thei natual habitat</p>
+            </div>
+            <div class="activity">
+                <img src="properties/pt2.jpg" alt="">
+                <h3>Strolling Through Bekol Savanna</h3>
+                <p>Walk across vast golden grassland with Mount Baluran as a dramatic backdrop - a landscape often called the "Little Africa of Java</p>
+            </div>
+            <div class="activity">
+                <img src="properties/tower.jpg" alt="">
+                <h3>Climb the Observation Tower</h3>
+                <p>Get a panoramic view of the entire savanna and surrounding forest from the top of the tower — perfect for birdwatching and spotting wildlife from afar.</p>
+            </div>
+            <div class="activity">
+                <img src="properties/pt4.jpg" alt="">
+                <h3>Nature Education</h3>
+                <p>Learn about Baluran’s unique ecosystem, conservation efforts, and the importance of protecting endangered species.</p>
+            </div>
+            </div>
+            <button class="slider-btn next">&#10095;</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Aaliyah. All rights reserved.</p>
+    </footer>
+
+
+    <script>
+        const slider = document.querySelector('.activities-slider');
+        const nextBtn = document.querySelector('.slider-btn.next');
+        const prevBtn = document.querySelector('.slider-btn.prev');
+        const slideWidth = 324; // width card + gap
+
+        nextBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: slideWidth, behavior: 'smooth' });
+        });
+
+        prevBtn.addEventListener('click', () => {
+        slider.scrollBy({ left: -slideWidth, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
